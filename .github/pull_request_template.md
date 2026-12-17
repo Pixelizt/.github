@@ -1,4 +1,8 @@
 <!-- Pixelizt Pull Request form. Fill every section before asking for review. -->
+<!-- Start the title with your name, for example: [Aayush] Add catering enquiry form -->
+
+## Made by
+<!-- Your full name, for example Aayush Thakur or Arshitha Safrin -->
 
 ## What changed
 <!-- What did you build, fix or change? -->
